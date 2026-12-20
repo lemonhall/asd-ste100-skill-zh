@@ -118,3 +118,7 @@ python scripts/ste-lint-zh.py examples/after-only.md  # 应打印 硬违规 0 �
 
 MIT。规则分类参考上游 danyuchn/asd-ste100-skill（MIT）；未复制其文字、示例与代码。
 ASD-STE100 标准正文与受控词表不在本仓库中。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
