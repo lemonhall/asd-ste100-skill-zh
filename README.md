@@ -1,5 +1,7 @@
 # 受控中文技术写作技能（ASD-STE100 中文化）
 
+[![Awesome LLM Projects](https://awesome-llm.su/badge/lemonhall/asd-ste100-skill-zh.svg)](https://awesome-llm.su/en/projects/lemonhall/asd-ste100-skill-zh)
+
 把含糊、啰嗦、容易被误读的中文技术文本，改写成受控中文：一句一动作、主动语态、一词一义、去名词化、
 去营销形容词与套话。
 
